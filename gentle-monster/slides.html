@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Gentle Monster, taken apart: slides</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,300..700;1,300..700&family=Inter:wght@400;600&display=swap">
+<style>
+body{margin:0;background:#1d130c;padding:24px 0}
+.frame{margin:0 auto 24px;overflow:hidden}
+.slide{width:1920px;height:1080px;transform-origin:0 0}
+.slide section{position:relative;width:1920px;height:1080px;overflow:hidden}
+x-shape{display:block} x-shape[kind=ellipse]{border-radius:50%}
+section{box-sizing:border-box;padding:128px 128px 160px;background:#F5EFE3;color:#2A1B12;font-family:'Inter',Arial,sans-serif;font-size:28px;line-height:1.45}
+section.tan{background:#E9E0CE}
+section.dark{background:#2A1B12;color:#F5EFE3}
+h1,h2,h3{font-family:'Fraunces',Georgia,serif;font-weight:400;margin:0;color:inherit}
+h1{font-size:168px;line-height:1.02;font-weight:300;letter-spacing:-0.02em}
+h2{font-size:72px;line-height:1.1;margin:0 0 40px}
+h2.big{font-size:88px;line-height:1.1;margin:0 0 48px}
+h3{font-size:40px;line-height:1.15}
+p{margin:0;font-size:28px;line-height:1.45;color:#4A3A2E}
+.dark p{color:#E9E0CE}
+.eyebrow{font-size:24px;line-height:1.2;letter-spacing:0.14em;text-transform:uppercase;font-weight:600;color:#6A5848;margin:0 0 24px}
+.dark .eyebrow{color:#C8D5A6}
+.foot{position:absolute;left:128px;bottom:64px;width:1664px;font-size:24px;line-height:1;color:#6A5848;margin:0}
+.dark .foot{color:#BFB29F}
+.lead{font-size:32px;max-width:1180px}
+.cards{display:flex;gap:24px}
+.card{flex:1;box-sizing:border-box;padding:40px}
+.card.green{background:#C8D5A6}
+.card.blue{background:#AFC3EC}
+.card.pink{background:#F3D3D6}
+.card.ink{background:#2A1B12}
+.card.outline{border:2px solid #CFC3AE}
+.card h3{margin:0 0 16px}
+.card .meta{font-size:24px;line-height:1.35;color:#5A4838;margin:0 0 16px}
+.card .small{font-size:26px;line-height:1.4}
+.card .num{font-family:'Fraunces',Georgia,serif;font-size:104px;line-height:1;font-weight:300;color:#2A1B12;margin:0 0 20px}
+.card.ink .num{color:#F5EFE3}
+.card.ink p{color:#E9E0CE}
+.card .date{font-size:24px;line-height:1.2;letter-spacing:0.1em;text-transform:uppercase;font-weight:600;color:#5A4838;margin:0 0 12px}
+.row{display:flex;gap:48px;align-items:baseline;padding:20px 0;border-top:1px solid #CFC3AE}
+.row h3{width:470px;flex:none;font-size:36px}
+.row .rtxt{flex:1;font-size:26px;line-height:1.4}
+.row .rmeta{font-size:24px;line-height:1.3;color:#6A5848;margin:6px 0 0}
+.grid2{display:flex;flex-wrap:wrap;gap:0 64px}
+.grid2 .cell{width:800px;box-sizing:border-box;padding:28px 0;border-top:1px solid #CFC3AE}
+.grid2 .cell h3{margin:0 0 12px;font-size:40px}
+.cols{display:flex;gap:48px}
+.cols .col{flex:1}
+.cols .col h3{font-size:36px;margin:0 0 14px}
+.cols .col p{font-size:26px;line-height:1.4}
+.barrow{display:flex;align-items:center;gap:32px;margin:0 0 28px}
+.barrow .blabel{width:520px;flex:none;font-size:28px;color:#F5EFE3}
+.barrow .btrack{flex:1}
+.barrow .bar{height:56px}
+.barrow .bval{width:230px;flex:none;font-size:28px;color:#F5EFE3;text-align:right}
+.links{display:flex;gap:64px}
+.links ul{margin:0;padding-left:28px;font-size:26px;line-height:1.7}
+.links a{color:#2A1B12;text-decoration:underline}
+
+</style></head><body>
+<div class="frame"><div class="slide"><section id="cover" data-transition="fade" style="display:flex;flex-direction:column;justify-content:flex-end">
+<x-shape kind="ellipse" style="position:absolute;left:128px;top:128px;width:88px;height:88px;background:#C8D5A6"></x-shape>
+<x-shape kind="ellipse" style="position:absolute;left:176px;top:128px;width:88px;height:88px;background:#AFC3EC"></x-shape>
+<x-shape kind="ellipse" style="position:absolute;left:224px;top:128px;width:88px;height:88px;background:#F3D3D6"></x-shape>
+<p class="eyebrow">Brand teardown · Retail and brand strategy</p>
+<h1>Gentle Monster,<br><i>taken apart</i></h1>
+<p style="font-size:36px;max-width:1200px;margin:40px 0 40px">How a Korean eyewear brand turned stores, drops and collaborations into one media system, and what keeps it from becoming predictable.</p>
+<p style="font-size:24px;color:#6A5848">By Christina Wang · December 2026 · Public sources only</p>
+</section>
+</div></div>
+<div class="frame"><div class="slide"><section id="thesis" class="dark" data-transition="fade">
+<p class="eyebrow">The thesis</p>
+<h2 class="big">Gentle Monster sells an experience first and sunglasses second. The frames are the souvenir.</h2>
+<p class="lead" style="color:#E9E0CE">Stores, campaign films and collaborations work as one media system. That model took parent company IICOMBINED to about $540M in 2025 revenue, but 2025 was also its first revenue decline in five years.</p>
+<p class="foot">Gentle Monster, taken apart</p>
+</section>
+</div></div>
+<div class="frame"><div class="slide"><section id="argument" data-transition="fade">
+<p class="eyebrow">The argument</p>
+<h2>Four parts to the case</h2>
+<div class="grid2">
+<div class="cell"><h3>1 · Stores are the engine</h3><p class="rtxt" style="font-size:26px;line-height:1.4">Each flagship is an art installation that people photograph, revisit and then buy from, which makes retail the brand’s main marketing channel.</p></div>
+<div class="cell"><h3>2 · Drops are chapters</h3><p style="font-size:26px;line-height:1.4">Every season has a named concept, a director-led campaign film and pop-ups in several cities.</p></div>
+<div class="cell"><h3>3 · Collaborations do five jobs</h3><p style="font-size:26px;line-height:1.4">Luxury houses lend prestige, K-pop adds Asian reach, entertainment IP adds mass culture, artists add credibility and technology opens a new category.</p></div>
+<div class="cell"><h3>4 · The open question is dependence</h3><p style="font-size:26px;line-height:1.4">Growth leaned on one celebrity relationship and on spectacle, while look-alikes and smart glasses now test whether the product can carry the brand.</p></div>
+</div>
+<p class="foot">Gentle Monster, taken apart</p>
+</section>
+</div></div>
+<div class="frame"><div class="slide"><section id="glance" class="tan" data-transition="fade">
+<p class="eyebrow">Brand snapshot</p>
+<h2>The brand at a glance</h2>
+<div class="cards">
+<div class="card green"><p class="num">₩772.3B</p><p class="small">2025 group revenue, down 2.1%</p></div>
+<div class="card blue"><p class="num">84</p><p class="small">stores worldwide in 2026</p></div>
+<div class="card pink"><p class="num">~40%</p><p class="small">of sales from overseas</p></div>
+<div class="card ink"><p class="num">-24.3%</p><p class="small">2025 operating profit, to about ₩177B</p></div>
+</div>
+<p style="margin-top:48px;max-width:1300px;font-size:26px;line-height:1.4">Revenue and profit are group figures for IICOMBINED, Gentle Monster’s parent company. Gentle Monster itself is nearly 80% of group revenue.</p>
+<p class="foot">Gentle Monster, taken apart</p>
+</section>
+</div></div>
+<div class="frame"><div class="slide"><section id="dna" data-transition="fade">
+<p class="eyebrow">Brand DNA</p>
+<h2>Three tensions it keeps in play</h2>
+<p style="max-width:1400px;margin:0 0 40px;font-size:28px">Hankook Kim, a former English summer-camp operator, founded Gentle Monster in Seoul in 2011. His starting insight was that most global frames were built around Western facial structure, leaving a gap for oversized frames with lower nose bridges for Korean and wider Asian faces.</p>
+<div class="cards">
+<div class="card green"><h3>Gentle <i>and</i> monster</h3><p class="small">Kim describes the name as a duality inside every person, and the house style he calls weird beauty lives in that gap.</p></div>
+<div class="card blue"><h3>Product <i>and</i> art</h3><p class="small">The aim is more than selling product. Unpredictability is the stated strategy: a brand that keeps surprising is hard to copy.</p></div>
+<div class="card pink"><h3>Korean <i>and</i> global</h3><p class="small">The fit insight gave it a defensible home market, and the Korean Wave carried it into global fashion without European heritage.</p></div>
+</div>
+<p class="foot">Gentle Monster, taken apart</p>
+</section>
+</div></div>
+<div class="frame"><div class="slide"><section id="stores" class="tan" data-transition="fade">
+<p class="eyebrow">Store experience</p>
+<h2>Built to be remembered and shared</h2>
+<div class="row"><div style="width:470px;flex:none"><h3 style="width:auto">Los Angeles</h3><p class="rmeta">816 S Broadway · Oct 2017</p></div><p class="rtxt">The 15th store and first on the US West Coast, themed “Harvest”, with kinetic scarecrows by Jung Uk Yang guarding the entrance.</p></div>
+<div class="row"><div style="width:470px;flex:none"><h3 style="width:auto">HAUS DOSAN</h3><p class="rmeta">Seoul · 2021</p></div><p class="rtxt">A multi-brand concept that debuted The Probe, a six-legged robot built by the brand’s own Robotics Lab. Retail as an R&amp;D showcase.</p></div>
+<div class="row"><div style="width:470px;flex:none"><h3 style="width:auto">Beijing</h3><p class="rmeta">Sanlitun · 2022</p></div><p class="rtxt">The brand’s largest flagship at the time, a statement of scale in the Chinese market.</p></div>
+<div class="row"><div style="width:470px;flex:none"><h3 style="width:auto">HAUS NOWHERE</h3><p class="rmeta">Seoul · Sept 2025</p></div><p class="rtxt">A 14-story building in Seongsu-dong by BCHO Architects that doubles as headquarters and houses several of the group’s brands.</p></div>
+<div class="row"><div style="width:470px;flex:none"><h3 style="width:auto">New York</h3><p class="rmeta">70 Wooster St · Redesign, Sept 2026</p></div><p class="rtxt">The SoHo flagship was refit with the global debut of the Glossy Head Kinetic sculpture, so existing stores get refreshed rather than left to age.</p></div>
+<p class="foot">Gentle Monster, taken apart</p>
+</section>
+</div></div>
+<div class="frame"><div class="slide"><section id="why" class="dark" data-transition="fade">
+<p class="eyebrow">Store experience</p>
+<h2>Why it works</h2>
+<div class="cols">
+<div class="col"><h3>The store is the media buy</h3><p>Visitors photograph the installations, earning attention other brands pay platforms for.</p></div>
+<div class="col"><h3>Reasons to return</h3><p>Installations rotate and stores are redesigned, so a repeat visit shows something new.</p></div>
+<div class="col"><h3>Margin</h3><p>One analysis puts 2024 cost of goods at 15.7% of revenue against 32.4% at LVMH. Indicative, from a single source.</p></div>
+<div class="col"><h3>Dwell and basket</h3><p>Fragrance, tea, tableware and eyewear under one roof can turn one trip into several purchases.</p></div>
+</div>
+<p style="margin-top:64px;max-width:1400px;font-size:26px;line-height:1.4;color:#C8D5A6">Where it strains: spectacle is expensive to build and easy to imitate. IICOMBINED sued rival Blue Elephant in December 2025, alleging copied frames and a Myeongdong store that resembles its 2021 Shanghai flagship.</p>
+<p class="foot">Gentle Monster, taken apart</p>
+</section>
+</div></div>
+<div class="frame"><div class="slide"><section id="drops" class="tan" data-transition="fade">
+<p class="eyebrow">Drops</p>
+<h2>Released like a fashion season</h2>
+<p style="margin:0 0 36px;max-width:1500px">A named concept, a campaign film by a known director or artist, and pop-ups in several cities.</p>
+<div class="cards">
+<div class="card outline" style="padding:32px"><p class="date">2025</p><h3>BOLD</h3><p class="small">Tilda Swinton fronts the campaign.</p></div>
+<div class="card outline" style="padding:32px"><p class="date">Fall 2025</p><h3>Fall collection</h3><p class="small">Hunter Schafer in a short film directed by Nadia Lee Cohen.</p></div>
+<div class="card green" style="padding:32px"><p class="date">Jan 16, 2026</p><h3>Bouquet</h3><p class="small">Looping botanical frames, a film co-directed by FKA twigs and Jordan Hemingway, pop-ups in six cities.</p></div>
+<div class="card blue" style="padding:32px"><p class="date">Mar 7, 2026</p><h3>Circuit</h3><p class="small">A race-car structure meets Disney characters, in a collaboration with Disney and F1.</p></div>
+</div>
+<p style="margin-top:36px;font-size:26px;line-height:1.4">Pop-ups turn a drop into an event: West Hollywood, June 2026, with Mozza, a blind box and Beverly Hills Juice.</p>
+<p class="foot">Gentle Monster, taken apart</p>
+</section>
+</div></div>
+<div class="frame"><div class="slide"><section id="collab-a" data-transition="fade">
+<p class="eyebrow">Collaborations</p>
+<h2>Five types, five different jobs</h2>
+<p style="margin:0 0 40px;max-width:1500px">The strongest partnerships are built as spaces and stories, not just co-branded frames. Circuit’s Japan pop-up put an F1 machine beside an oversized Mickey object.</p>
+<div class="cards">
+<div class="card outline"><h3>Luxury houses</h3><p class="meta">Maison Margiela, Prada, Moncler, Mugler</p><p class="small"><b>Job:</b> borrows prestige and signals the brand belongs next to European luxury.</p><p class="small" style="margin-top:12px"><b>Watch-out:</b> Prada was an Asia-exclusive drop, so reach is limited by design.</p></div>
+<div class="card outline"><h3>K-pop and celebrity</h3><p class="meta">Jennie of BLACKPINK (2020, 2022, 2024), Kris Wu</p><p class="small"><b>Job:</b> drives Asian reach and fan-led hype.</p><p class="small" style="margin-top:12px"><b>Watch-out:</b> dependence on one face.</p></div>
+<div class="card outline"><h3>Entertainment IP</h3><p class="meta">Disney x F1 (Circuit), Tekken 8</p><p class="small"><b>Job:</b> mass-culture reach and younger buyers, with F1’s tribal fan base.</p><p class="small" style="margin-top:12px"><b>Watch-out:</b> IP owners limit how far the design can go.</p></div>
+</div>
+<p class="foot">Gentle Monster, taken apart</p>
+</section>
+</div></div>
+<div class="frame"><div class="slide"><section id="collab-b" data-transition="fade">
+<p class="eyebrow">Collaborations</p>
+<h2>The other two types, and what stays constant</h2>
+<div class="cards">
+<div class="card outline"><h3>Artists and designers</h3><p class="meta">Marcel Wanders, Song Mino, FKA twigs, Tilda Swinton</p><p class="small"><b>Job:</b> art credibility that supports the gallery-like stores.</p><p class="small" style="margin-top:12px"><b>Watch-out:</b> hard to turn into repeatable revenue.</p></div>
+<div class="card outline"><h3>Technology</h3><p class="meta">Huawei (2019), Google and Samsung on Android XR</p><p class="small"><b>Job:</b> opens a new product category. Google invested $100M for a reported 4% stake.</p><p class="small" style="margin-top:12px"><b>Watch-out:</b> bulk, battery life and reliance on a partner’s platform.</p></div>
+<div class="card pink"><h3>What stays constant</h3><p class="small">A steady stream of partners means no single one defines the brand, though it raises the creative load. Both sides reach a new audience.</p></div>
+</div>
+<p class="foot">Gentle Monster, taken apart</p>
+</section>
+</div></div>
+<div class="frame"><div class="slide"><section id="numbers" class="dark" data-transition="fade">
+<p class="eyebrow">Business model and numbers</p>
+<h2>Eyewear carries the group, and 2025 stalled it</h2>
+<p style="margin:0 0 40px;max-width:1500px">Revenue fell from ₩789.1B in 2024 to ₩772.3B in 2025. Operating profit fell 24.3%, from about ₩233.8B to about ₩177B.</p>
+<p class="eyebrow" style="margin-bottom:20px">2025 revenue by segment, ₩ billions</p>
+<div class="barrow"><p class="blabel">Eyewear (Gentle Monster)</p><div class="btrack"><div class="bar" style="width:100%;background:#C8D5A6"></div></div><p class="bval">604.9 · -1.5%</p></div>
+<div class="barrow"><p class="blabel">Cosmetics (Tamburins)</p><div class="btrack"><div class="bar" style="width:25.2%;background:#AFC3EC"></div></div><p class="bval">152.5 · -7.3%</p></div>
+<div class="barrow"><p class="blabel">Others (including Nudake)</p><div class="btrack"><div class="bar" style="width:2.5%;background:#F3D3D6"></div></div><p class="bval">14.9 · +42.3%</p></div>
+<p style="margin-top:36px;max-width:1500px;font-size:26px;line-height:1.4">Google put in $100M for about 4% in June 2025. ZWC Partners led a June 2026 round at ₩3.35T, about $2.18B.</p>
+<p class="foot">Gentle Monster, taken apart</p>
+</section>
+</div></div>
+<div class="frame"><div class="slide"><section id="risks" class="tan" data-transition="fade" style="padding-top:112px">
+<p class="eyebrow" style="margin-bottom:16px">Risks and tensions</p>
+<h2 style="margin-bottom:28px">The strengths are also the exposures</h2>
+<div class="row" style="padding:16px 0"><h3 style="font-size:34px">Celebrity concentration</h3><p class="rtxt">Korean outlets tie the 2025 slowdown to Jennie’s departure as the face of the brand. This is commentary, not proven cause.</p></div>
+<div class="row" style="padding:16px 0"><h3 style="font-size:34px">Look-alike competition</h3><p class="rtxt">Blue Elephant grew from ₩0.9B in 2022 to ₩30B in 2024 selling low-priced glasses. Prosecutors allege 321,000 imitation units of 51 models.</p></div>
+<div class="row" style="padding:16px 0"><h3 style="font-size:34px">Spectacle over product</h3><p class="rtxt">If visits do not convert to repeat purchases, store costs outrun returns.</p></div>
+<div class="row" style="padding:16px 0"><h3 style="font-size:34px">Hardware execution</h3><p class="rtxt">Smart eyewear has struggled with bulk and battery life. A weak first product would hurt a brand built on taste.</p></div>
+<div class="row" style="padding:16px 0"><h3 style="font-size:34px">Home-market softness</h3><p class="rtxt">Korean fashion brands are looking overseas as domestic demand cools, so overseas growth has to replace slower domestic sales.</p></div>
+<p class="foot">Gentle Monster, taken apart</p>
+</section>
+</div></div>
+<div class="frame"><div class="slide"><section id="recs-a" data-transition="fade">
+<p class="eyebrow">What I would do next</p>
+<h2>Make the product the reason people come back</h2>
+<div class="cards">
+<div class="card green"><h3>Build a bench of regional ambassadors</h3><p class="small">Reduces the Jennie-style dependency.</p><p class="small" style="margin-top:16px"><b>Measure:</b> share of campaign-driven sales by ambassador.</p></div>
+<div class="card blue"><h3>Make two or three hero silhouettes permanent</h3><p class="small">Market the fit story as the original moat.</p><p class="small" style="margin-top:16px"><b>Measure:</b> repeat purchase and sell-through on hero frames versus seasonal drops.</p></div>
+<div class="card pink"><h3>Turn store visits into appointments</h3><p class="small">Fitting, lens and repair services give visitors a reason to buy and return.</p><p class="small" style="margin-top:16px"><b>Measure:</b> visit-to-purchase conversion and second-purchase rate.</p></div>
+</div>
+<p class="foot">Gentle Monster, taken apart</p>
+</section>
+</div></div>
+<div class="frame"><div class="slide"><section id="recs-b" data-transition="fade">
+<p class="eyebrow">What I would do next</p>
+<h2>Two more moves</h2>
+<div class="cards">
+<div class="card green" style="padding:56px"><h3 style="font-size:48px">Stage smart eyewear through pop-ups</h3><p style="font-size:32px;line-height:1.4">Let people test comfort before buying.</p><p style="font-size:32px;line-height:1.4;margin-top:24px"><b>Measure:</b> trial-to-preorder rate, then returns and battery complaints.</p></div>
+<div class="card blue" style="padding:56px"><h3 style="font-size:48px">Protect designs and store concepts early</h3><p style="font-size:32px;line-height:1.4">The Blue Elephant case shows both can be copied.</p><p style="font-size:32px;line-height:1.4;margin-top:24px"><b>Measure:</b> design registrations per collection and time from copy to enforcement.</p></div>
+</div>
+<p class="foot">Gentle Monster, taken apart</p>
+</section>
+</div></div>
+<div class="frame"><div class="slide"><section id="question" class="dark" data-transition="fade">
+<p class="eyebrow">The core question</p>
+<h2 class="big" style="font-size:96px">What keeps a brand built on surprise from becoming predictable?</h2>
+<p style="font-size:36px;line-height:1.4;max-width:1300px;margin-top:24px">The answer so far is a strong product, a wider set of faces, and stores that earn repeat visits.</p>
+<p class="foot">Gentle Monster, taken apart</p>
+</section>
+</div></div>
+<div class="frame"><div class="slide"><section id="sources" class="tan" data-transition="fade">
+<p class="eyebrow">Sources and caveats</p>
+<h2>Public information only</h2>
+<p style="max-width:1500px;font-size:26px;line-height:1.45;margin:0 0 40px">Gathered on December 19, 2026. Store counts, investor details and valuations differ by source. The cost-of-goods comparison and overseas shares each come from one analysis. Links between the 2025 slowdown and Jennie’s departure are outlets’ interpretations. Financial figures come from news coverage of IICOMBINED’s disclosures, so check filings before publishing.</p>
+<div class="links">
+<ul>
+<li><a href="https://en.sedaily.com/finance/2026/04/03/gentle-monsters-operating-profit-falls-24-percent-as">Seoul Economic Daily</a></li>
+<li><a href="https://jingdaily.com/intels/2026-06/05/gentle-monster-parent-iicombined-secures-zwc-partners-funding">Jing Daily</a></li>
+<li><a href="https://asiadesignprize.com/media/270950">Asia Design Prize</a></li>
+<li><a href="https://aevryone.com/blog/gentle-monster-teardown/">Aevryone</a></li>
+<li><a href="https://www.highsnobiety.com/p/gentle-monster-haus-nowhere-seoul/">Highsnobiety</a></li>
+</ul>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/Gentle_Monster">Wikipedia</a></li>
+<li><a href="https://hypebeast.com/2025/6/google-gentle-monster-stake-100-million-4-percent-smart-glasses-investment-info">Hypebeast on Google</a></li>
+<li><a href="https://hypebeast.com/2026/2/gentle-monster-f1-disney-bobby-hundreds-interview">Hypebeast on Disney and F1</a></li>
+<li><a href="https://www.koreaherald.com/article/10906068">Korea Herald</a></li>
+<li><a href="https://revetir.com/us/editorial/spotlight/hankook-kim-sees-the-future">REVETIR</a></li>
+</ul>
+</div>
+<p class="foot">Gentle Monster, taken apart</p>
+</section>
+</div></div>
+
+<script>
+function fit(){var w=Math.min(window.innerWidth-32,1920),k=w/1920;
+document.querySelectorAll('.frame').forEach(function(f){f.style.width=w+'px';f.style.height=(1080*k)+'px';f.firstChild.style.transform='scale('+k+')';});}
+fit();addEventListener('resize',fit);
+</script></body></html>
